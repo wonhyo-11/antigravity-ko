@@ -1,0 +1,7 @@
+# Google 원본/패치된 앱 파일은 저장소에 올리지 않음
+backup/
+out/
+*.asar
+__pycache__/
+*.pyc
+main.js
