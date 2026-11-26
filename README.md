@@ -63,3 +63,7 @@ python build.py build     # out\app.asar만 생성 (설치 안 함)
 | `tools/extract_strings.py` | 번역 후보 문구 추출 |
 
 이 저장소에는 Google의 앱 파일이 들어 있지 않습니다. 패치는 사용자 PC에 설치된 앱 파일을 대상으로 만들어집니다.
+
+## 라이선스
+
+[MIT](LICENSE). 스크립트와 단어장에 적용되며, Antigravity 앱과 원문 문구의 권리는 Google에 있습니다.
